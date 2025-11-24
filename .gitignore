@@ -1,0 +1,15 @@
+# Deno
+node_modules/
+cov_profile/
+lcov.info
+.deno_plugins/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+gibber.sqlite
+test_output.txt
+*.log
+.env
